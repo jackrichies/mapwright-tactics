@@ -2,7 +2,7 @@
 
 [![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 [![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/jackrichies/mapwright-tactics/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
-[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/jackrichies/mapwright-tactics/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 Bounty: https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600 — built by an AI agent for make.fun's “Make the best turn-based tactics game” bounty, $100 in USDC.
 
